@@ -1,0 +1,9 @@
+{"version": 1, "project": "regex",
+ "modules": ["Regex", "Regex.Data.BitMatrix"],
+ "claims": [
+  {"says": "Compiling any regular expression yields a well-formed NFA: it has at least one node and every node's successor indices point inside the node array.", "theorem": "Regex.NFA.compile_wf", "about": "code"},
+  {"says": "Appending the compiled nodes of any regular expression to a well-formed NFA, with a continuation index inside it, gives a well-formed NFA again.", "theorem": "Regex.NFA.pushRegex_wf", "about": "code"},
+  {"says": "Appending the compiled nodes of a regular expression to an NFA leaves every node already in it unchanged.", "theorem": "Regex.NFA.pushRegex_get_lt", "about": "code"},
+  {"says": "Each time the all-matches iterator returns a match, the iterator it returns stands at a strictly later position in the haystack.", "theorem": "Regex.Matches.lt_next?_some", "about": "code"},
+  {"says": "After setting cell (x, y) of a bit matrix, a cell reads true exactly when it is that cell or it was already true.", "theorem": "Regex.Data.BitMatrix.get_set", "about": "code"}
+ ]}
